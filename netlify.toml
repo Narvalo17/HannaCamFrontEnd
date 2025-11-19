@@ -1,0 +1,21 @@
+# Configuration Netlify pour le déploiement du frontend
+
+[build]
+  publish = "."
+  command = "echo 'No build needed'"
+
+# Redirections pour le SPA (Single Page Application)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Headers de sécurité
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    X-XSS-Protection = "1; mode=block"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+

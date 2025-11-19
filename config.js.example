@@ -1,0 +1,18 @@
+// ============================================
+// FICHIER DE CONFIGURATION - EXEMPLE
+// ============================================
+// 
+// Pour utiliser ce fichier en production :
+// 1. Copiez ce fichier et renommez-le en "config.js"
+// 2. Remplacez l'URL par l'URL de votre backend
+// 3. Ajoutez cette ligne dans index.html AVANT script.js :
+//    <script src="config.js"></script>
+//
+// ============================================
+
+// URL de votre backend en production
+window.API_BASE_URL = 'https://votre-backend.railway.app';
+
+// Exemple pour Netlify avec variable d'environnement :
+// window.API_BASE_URL = process.env.API_BASE_URL || 'https://votre-backend.railway.app';
+

@@ -1,0 +1,54 @@
+# Fichiers sensibles - NE JAMAIS COMMITER
+.env
+*.env
+.env.local
+.env.production
+.env.development
+
+# Fichiers de configuration avec données sensibles
+BackEnd/src/main/resources/application.properties
+BackEnd/application.properties
+
+# Clés et certificats
+*.key
+*.pem
+*.p12
+*.jks
+secrets/
+*.secret
+
+# Fichiers de log
+*.log
+logs/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Build
+target/
+build/
+dist/
+*.class
+*.jar
+*.war
+
+# Node modules (si vous utilisez npm)
+node_modules/
+package-lock.json
+
+# Fichiers temporaires
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
