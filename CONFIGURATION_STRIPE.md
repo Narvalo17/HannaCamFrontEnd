@@ -118,5 +118,5 @@ Puis créez un fichier `application-local.properties` pour vos clés locales (no
 - Documentation Stripe : https://stripe.com/docs
 - Guide de test : https://stripe.com/docs/testing
 
-pk_test_51SRYvsDYHHmO3Tnj8fMrMvVLV2MFRJ8arY85ucVJX5Cx4lOn8bTgogVcL851pKDn6nzrtcGb1IluxizYNHNw0nsp00qo6n6Zi4
-sk_test_51SRYvsDYHHmO3TnjnYrIM5Vg9wZa5cidKwiKwMfss66CsvtgD0ZwOwhHbAEcO9qZW7kXcOLPascEGBAN8O1J0D8A00zexuU3XG
+[PK_TEST_KEY_REDACTED]
+[SK_TEST_KEY_REDACTED]
