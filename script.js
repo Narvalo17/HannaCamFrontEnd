@@ -68,7 +68,7 @@ if (lightbox && lightboxClose) {
 // Configuration de l'API
 // En production, cette valeur peut être définie via une variable d'environnement
 // ou via un script dans index.html avant le chargement de ce fichier
-const API_BASE_URL = window.API_BASE_URL || 'http://localhost:8080';
+const API_BASE_URL = window.API_BASE_URL || 'https://reliable-creation-production-2e03.up.railway.app';
 
 // Helper: format a Date as local ISO with offset (e.g. 2025-10-20T15:00:00+02:00)
 function formatLocalISOWithOffset(date) {
